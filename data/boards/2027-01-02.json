@@ -1,0 +1,197 @@
+{
+  "board": {
+    "w": 10,
+    "h": 10,
+    "cells": [
+      null,
+      null,
+      {
+        "kind": "LNV"
+      },
+      null,
+      {
+        "kind": "LNV"
+      },
+      null,
+      {
+        "kind": "BCN"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "CIN"
+      },
+      null,
+      null,
+      null,
+      {
+        "kind": "PLT"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "MRF"
+      },
+      {
+        "kind": "LNH"
+      },
+      {
+        "kind": "MRF"
+      },
+      {
+        "kind": "PLT"
+      },
+      null,
+      {
+        "kind": "BCN"
+      },
+      {
+        "kind": "PLT"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "CIN"
+      },
+      {
+        "kind": "CIN"
+      },
+      {
+        "kind": "LNH"
+      },
+      {
+        "kind": "CIN"
+      },
+      {
+        "kind": "BCN"
+      },
+      {
+        "kind": "PLT"
+      },
+      null,
+      {
+        "kind": "MRF"
+      },
+      null,
+      {
+        "kind": "PLT"
+      },
+      null,
+      {
+        "kind": "BCN"
+      },
+      {
+        "kind": "CIN"
+      },
+      {
+        "kind": "SHD"
+      },
+      null,
+      {
+        "kind": "SNG"
+      },
+      {
+        "kind": "SNG"
+      },
+      null,
+      {
+        "kind": "BCN"
+      },
+      null,
+      {
+        "kind": "SHD"
+      },
+      {
+        "kind": "PLT"
+      },
+      {
+        "kind": "LNH"
+      },
+      {
+        "kind": "BCN"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "PLT"
+      },
+      {
+        "kind": "SNG"
+      },
+      {
+        "kind": "LNH"
+      },
+      null,
+      {
+        "kind": "CIN"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "LNV"
+      },
+      {
+        "kind": "PLT"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "CIN"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "kind": "MRB"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "spark": "SKEW",
+    "rulesetVersion": 1
+  },
+  "stats": {
+    "chainDepth": 11,
+    "destroyedCount": 26,
+    "destroyedPercent": 86,
+    "topScorePlacementsCount": 1,
+    "medianScore": 480,
+    "decoyCount": 7,
+    "isCleanSweep": false
+  },
+  "attempts": 2,
+  "degraded": false,
+  "dayNumber": 367,
+  "dateStr": "2027-01-02"
+}
