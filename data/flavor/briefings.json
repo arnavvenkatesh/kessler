@@ -1,39 +1,4 @@
 {
-  "2026-12-21": {
-    "sectorName": "Sector #808 // Aerosat Relic",
-    "line1": "Telemetry reports decaying upper stage rocket bodies intersecting primary flight path.",
-    "line2": "Single kinetic spark detonation required to ignite controlled chain neutralization."
-  },
-  "2026-12-22": {
-    "sectorName": "Sector #809 // Synodic Track 09",
-    "line1": "Automated collision avoidance maneuvering thrusters have depleted propellant reserves.",
-    "line2": "Clearance corridor window estimated under four orbital passes before atmospheric burn."
-  },
-  "2026-12-23": {
-    "sectorName": "Sector #810 // Zenith Transfer Node",
-    "line1": "Defunct navigation satellite bus fractured into unmapped fragments along retrograde vector.",
-    "line2": "Ground control requires optimal chain propagation to prevent cascade runaway."
-  },
-  "2026-12-24": {
-    "sectorName": "Sector #811 // Iridium Scatter Sector",
-    "line1": "Radar tracking station at Thule logs irregular cross-section debris in degrading low orbit.",
-    "line2": "Secondary shrapnel dispersion models indicate high risk of adjacent cluster contamination."
-  },
-  "2026-12-25": {
-    "sectorName": "Sector #812 // Retrograde Debris Hub",
-    "line1": "Telemetry reports decaying upper stage rocket bodies intersecting primary flight path.",
-    "line2": "Single kinetic spark detonation required to ignite controlled chain neutralization."
-  },
-  "2026-12-26": {
-    "sectorName": "Sector #813 // Vanguard Junction",
-    "line1": "Automated collision avoidance maneuvering thrusters have depleted propellant reserves.",
-    "line2": "Clearance corridor window estimated under four orbital passes before atmospheric burn."
-  },
-  "2026-12-27": {
-    "sectorName": "Sector #814 // Titan Fragment Belt",
-    "line1": "Defunct navigation satellite bus fractured into unmapped fragments along retrograde vector.",
-    "line2": "Ground control requires optimal chain propagation to prevent cascade runaway."
-  },
   "2026-12-28": {
     "sectorName": "Sector #815 // Polar Apogee Field",
     "line1": "Radar tracking station at Thule logs irregular cross-section debris in degrading low orbit.",
@@ -148,5 +113,40 @@
     "sectorName": "Sector #837 // Vanguard Junction",
     "line1": "Automated collision avoidance maneuvering thrusters have depleted propellant reserves.",
     "line2": "Clearance corridor window estimated under four orbital passes before atmospheric burn."
+  },
+  "2027-01-20": {
+    "sectorName": "Sector #838 // Titan Fragment Belt",
+    "line1": "Defunct navigation satellite bus fractured into unmapped fragments along retrograde vector.",
+    "line2": "Ground control requires optimal chain propagation to prevent cascade runaway."
+  },
+  "2027-01-21": {
+    "sectorName": "Sector #839 // Polar Apogee Field",
+    "line1": "Radar tracking station at Thule logs irregular cross-section debris in degrading low orbit.",
+    "line2": "Secondary shrapnel dispersion models indicate high risk of adjacent cluster contamination."
+  },
+  "2027-01-22": {
+    "sectorName": "Sector #840 // Aerosat Relic",
+    "line1": "Telemetry reports decaying upper stage rocket bodies intersecting primary flight path.",
+    "line2": "Single kinetic spark detonation required to ignite controlled chain neutralization."
+  },
+  "2027-01-23": {
+    "sectorName": "Sector #841 // Synodic Track 09",
+    "line1": "Automated collision avoidance maneuvering thrusters have depleted propellant reserves.",
+    "line2": "Clearance corridor window estimated under four orbital passes before atmospheric burn."
+  },
+  "2027-01-24": {
+    "sectorName": "Sector #842 // Zenith Transfer Node",
+    "line1": "Defunct navigation satellite bus fractured into unmapped fragments along retrograde vector.",
+    "line2": "Ground control requires optimal chain propagation to prevent cascade runaway."
+  },
+  "2027-01-25": {
+    "sectorName": "Sector #843 // Iridium Scatter Sector",
+    "line1": "Radar tracking station at Thule logs irregular cross-section debris in degrading low orbit.",
+    "line2": "Secondary shrapnel dispersion models indicate high risk of adjacent cluster contamination."
+  },
+  "2027-01-26": {
+    "sectorName": "Sector #844 // Retrograde Debris Hub",
+    "line1": "Telemetry reports decaying upper stage rocket bodies intersecting primary flight path.",
+    "line2": "Single kinetic spark detonation required to ignite controlled chain neutralization."
   }
 }
